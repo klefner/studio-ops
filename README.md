@@ -23,6 +23,15 @@ every game* lives here once.
 - **`templates/SOURCE_OF_TRUTH_TEMPLATE.md`** — the shape every game repo's own `SOURCE_OF_TRUTH.md` should
   follow. Copy it into a game repo's root, fill it in with that game's real facts, keep it current.
 
+## Adoption status
+
+| Repo | Status |
+| --- | --- |
+| `klefner/lumina` | Adopted — `AGENTS.md` + `SOURCE_OF_TRUTH.md` in place (PR #21) |
+| `klefner/Holesy` | Not yet — has its own larger, pre-existing governance system; migrating it is real surgery, not a drop-in. Tracked in [Holesy#2](https://github.com/klefner/Holesy/issues/2). Needs a dedicated Codex prompt, not a Claude session, since Codex holds the local-machine context that migration needs. |
+| `klefner/klefner.github.io` | Not yet — small static hub page, low urgency |
+| Any new game repo | Adopt from day one — see below, don't reinvent or duplicate |
+
 ## Adding a new game repo to the studio
 
 1. Copy `templates/SOURCE_OF_TRUTH_TEMPLATE.md` into the new repo's root as `SOURCE_OF_TRUTH.md`, filled in
