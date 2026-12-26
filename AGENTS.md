@@ -64,7 +64,8 @@ in its own right — flag it rather than silently working around it.
 3. Verify, don't assume: current branch and whether it matches its upstream; whether `main` is current;
    the live deploy state, if the request touches production or "what's live."
 4. State what was verified and any real limitations (no local access, stale cache, etc.) before proceeding.
-5. Only then choose the applicable role(s) above and act.
+5. For game design, implementation, assets, UI or playtesting, read [GAME_STUDIO_WORKFLOW.md](GAME_STUDIO_WORKFLOW.md), select the relevant specialist capability, and record availability and scope. For a legacy repo, honor its existing governed startup and source-of-truth equivalents.
+6. Only then choose the applicable role(s) above and act.
 
 ## Portability Note
 

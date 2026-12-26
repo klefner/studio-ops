@@ -20,6 +20,7 @@ every game* lives here once.
 
 - **`AGENTS.md`** — the portable operating contract. Any AI system (or human) working on any game repo
   should read this first.
+- **[`GAME_STUDIO_WORKFLOW.md`](GAME_STUDIO_WORKFLOW.md)** — shared Game Studio integration, specialist selection, game-specific quality gates and handoff evidence.
 - **`templates/SOURCE_OF_TRUTH_TEMPLATE.md`** — the shape every game repo's own `SOURCE_OF_TRUTH.md` should
   follow. Copy it into a game repo's root, fill it in with that game's real facts, keep it current.
 
